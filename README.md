@@ -18,4 +18,10 @@ Because this is a single static HTML page, there is nothing to install. You can 
    ```
    Then visit <http://localhost:8000/index.html> in your browser. Stop the server with `Ctrl+C` when you are done.
 
+   If you prefer a one-liner, you can also run the provided helper script from the repo root:
+   ```bash
+   ./serve.sh
+   ```
+   It launches the same local server on port 8000 with safe defaults.
+
 The form is fully client-side and shows a confirmation banner on submission.
