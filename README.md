@@ -6,6 +6,16 @@ This repository contains a simple public-facing web form for New York City resid
 - Graffiti location (address, borough, nearby details, ownership checkbox)
 - Graffiti details (surface, approximate size, description)
 
-## Running locally
+## Running locally / Previewing
 
-Open `index.html` in any modern web browser. The form is fully client-side and shows a confirmation banner on submission.
+Because this is a single static HTML page, there is nothing to install. You can preview it in two ways:
+
+1. **Open the file directly**: double-click `index.html` (or drag it into a browser window). This is the quickest option.
+2. **Run a lightweight local server** (useful if your browser blocks local file requests):
+   ```bash
+   cd path/to/repo
+   python -m http.server 8000
+   ```
+   Then visit <http://localhost:8000/index.html> in your browser. Stop the server with `Ctrl+C` when you are done.
+
+The form is fully client-side and shows a confirmation banner on submission.
